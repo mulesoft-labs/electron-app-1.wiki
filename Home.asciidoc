@@ -1,0 +1,16 @@
+Welcome to the connectivity-gannt wiki!
+
+= Configuration
+
+This app need to integrate with kiwi to obtain jira-data. For that you need to define a config.json file with these fields:
+
+.configuration
+[source,json]
+----
+{
+	"kiwi_authentication" : {
+            	"email": "fake.connector.user@mulesoft.com",
+            	"password":"j1m3n4"
+            }
+}
+----
